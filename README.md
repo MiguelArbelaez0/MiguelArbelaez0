@@ -1,9 +1,9 @@
 # Miguel Arbeláez Vallejo
 
-**Desarrollador Full Stack Junior · Python · Flutter**  
+**Desarrollador Full Stack Junior · Java/Spring Boot · Angular/TypeScript · Python/FastAPI · .NET · Flutter**<br>
 Medellín, Colombia · Estudiante de Ingeniería de Sistemas en Fundación Universitaria CEIPA
 
-Construyo aplicaciones web, APIs y apps móviles que conectan interfaces, reglas de negocio y datos. Me interesa especialmente el desarrollo **Full Stack y backend**, con atención a autenticación, persistencia, pruebas y documentación.
+Construyo aplicaciones web, APIs y apps móviles que conectan interfaces, reglas de negocio y datos. Trabajo con Angular y Spring Boot en JAZA, además de React, Python, .NET y Flutter. Me interesa especialmente el desarrollo **Full Stack y backend**, con atención a autenticación, persistencia, pruebas y documentación.
 
 [**Portafolio**](https://miguel-arbelaez-portfolio.onrender.com/) · [**LinkedIn**](https://www.linkedin.com/in/miguel-arbel%C3%A1ez-vallejo-57719542b/) · [**Correo**](mailto:arbelaezvallejomiguel@gmail.com) · [**GitHub**](https://github.com/MiguelArbelaez0)
 
@@ -16,6 +16,12 @@ Construyo aplicaciones web, APIs y apps móviles que conectan interfaces, reglas
 - **Prácticas de desarrollo:** control de acceso, validación, pruebas automatizadas, Git y CI.
 
 ## Proyectos destacados
+
+### [JAZA · Portal de consultoría para restaurantes](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes)
+Portal Full Stack para gestionar el recorrido comercial de una consultoría gastronómica: solicitudes de cotización sin cuenta, panel privado para el equipo, notas internas, propuestas versionadas y aceptación que inicia una sola asesoría ligada a la versión aceptada.
+
+**Java 21 · Spring Boot · Spring Security · Spring Data JPA · Angular · TypeScript · PostgreSQL · Flyway · Docker Compose · OpenAPI · Testcontainers · GitHub Actions**
+[Versión 1.0.0](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/tree/v1.0.0) · Demo local · CI con pruebas backend y build frontend
 
 ### [VITALSYNC · Plataforma web de salud](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK)
 Aplicación académica Full Stack con portales para pacientes, médicos y administración, reservas, autorización por rol y videoconsultas. Incluye pagos simulados; no es un producto médico oficial.
