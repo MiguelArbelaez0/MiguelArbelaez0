@@ -9,7 +9,7 @@ Construyo aplicaciones web, APIs y apps móviles que conectan interfaces, reglas
 
 ## Lo que puedo aportar
 
-- **Full Stack y backend:** React, TypeScript, ASP.NET Core y APIs REST.
+- **Full Stack y backend:** Java, Spring Boot, Angular, React, TypeScript, ASP.NET Core y APIs REST.
 - **Python e IA:** Python, FastAPI, Flask y búsqueda semántica con Sentence Transformers.
 - **Datos e infraestructura:** PostgreSQL, MySQL, Supabase, Docker y persistencia relacional/documental.
 - **Aplicaciones móviles:** Flutter, Dart, BLoC/Cubit, Clean Architecture e integración con APIs.
@@ -18,7 +18,7 @@ Construyo aplicaciones web, APIs y apps móviles que conectan interfaces, reglas
 ## Proyectos destacados
 
 ### [JAZA · Portal de consultoría para restaurantes](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes)
-Portal Full Stack para gestionar el recorrido comercial de una consultoría gastronómica: solicitudes de cotización sin cuenta, panel privado para el equipo, notas internas, propuestas versionadas y aceptación que inicia una sola asesoría ligada a la versión aceptada.
+Portal Full Stack para gestionar el recorrido comercial de una consultoría para negocios del sector: solicitudes de cotización sin cuenta, panel privado para el equipo, notas internas, propuestas versionadas y aceptación que inicia una sola asesoría ligada a la versión aceptada.
 
 **Java 21 · Spring Boot · Spring Security · Spring Data JPA · Angular · TypeScript · PostgreSQL · Flyway · Docker Compose · OpenAPI · Testcontainers · GitHub Actions**
 [Versión 1.0.0](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/tree/v1.0.0) · Demo local · CI con pruebas backend y build frontend
