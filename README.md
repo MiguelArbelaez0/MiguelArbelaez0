@@ -1,9 +1,9 @@
 # Miguel Arbeláez Vallejo
 
-**Desarrollador Full Stack Junior · Java/Spring Boot · Angular/TypeScript · Python/FastAPI · .NET · Flutter**<br>
+**Desarrollador Full Stack con enfoque en backend**<br>
 Medellín, Colombia · Estudiante de Ingeniería de Sistemas en Fundación Universitaria CEIPA
 
-Construyo aplicaciones web, APIs y apps móviles que conectan interfaces, reglas de negocio y datos. Trabajo con Angular y Spring Boot en JAZA, además de React, Python, .NET y Flutter. Me interesa especialmente el desarrollo **Full Stack y backend**, con atención a autenticación, persistencia, pruebas y documentación.
+Desarrollo aplicaciones web y APIs REST como parte de mis proyectos académicos y personales. He trabajado con Java y Spring Boot, Python y FastAPI, y C# y .NET en backend, y con Angular y React en frontend. En mis proyectos aplico control de acceso, persistencia de datos, pruebas y documentación.
 
 [**Portafolio**](https://miguel-arbelaez-portfolio.onrender.com/) · [**LinkedIn**](https://www.linkedin.com/in/miguel-arbel%C3%A1ez-vallejo-57719542b/) · [**Correo**](mailto:arbelaezvallejomiguel@gmail.com) · [**GitHub**](https://github.com/MiguelArbelaez0)
 
@@ -17,12 +17,6 @@ Construyo aplicaciones web, APIs y apps móviles que conectan interfaces, reglas
 
 ## Proyectos destacados
 
-### [JAZA · Portal de consultoría para restaurantes](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes)
-Portal Full Stack para gestionar el recorrido comercial de una consultoría para negocios del sector: solicitudes de cotización sin cuenta, panel privado para el equipo, notas internas, propuestas versionadas y aceptación que inicia una sola asesoría ligada a la versión aceptada.
-
-**Java 21 · Spring Boot · Spring Security · Spring Data JPA · Angular · TypeScript · PostgreSQL · Flyway · Docker Compose · OpenAPI · Testcontainers · GitHub Actions**
-[Versión 1.0.0](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/tree/v1.0.0) · Demo local · CI con pruebas backend y build frontend
-
 ### [VITALSYNC · Plataforma web de salud](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK)
 Aplicación académica Full Stack con portales para pacientes, médicos y administración, reservas, autorización por rol y videoconsultas. Incluye pagos simulados; no es un producto médico oficial.
 
@@ -34,6 +28,12 @@ API que genera códigos de verificación, guarda hashes en PostgreSQL y aplica e
 
 **C# · .NET 10 · ASP.NET Core · Marten · PostgreSQL · MailKit**  
 [Release v1.0.0](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE/releases/tag/v1.0.0) · compilación y análisis de dependencias verificados
+
+### [JAZA · Portal de consultoría para restaurantes](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes)
+Proyecto de portafolio para gestionar solicitudes de cotización y propuestas versionadas desde un panel privado.
+
+**Java 21 · Spring Boot · Angular · PostgreSQL · Docker Compose**  
+[Versión 1.0.0](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/tree/v1.0.0) · Demo local
 
 ### [SoundFlow AI · Búsqueda semántica de música](https://github.com/MiguelArbelaez0/SOUNDFLOW-PRO)
 Buscador de canciones por significado usando embeddings y búsqueda vectorial.
