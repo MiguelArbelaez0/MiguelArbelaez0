@@ -30,12 +30,6 @@ API que genera códigos de verificación, guarda hashes en PostgreSQL y aplica e
 **C# · .NET 10 · ASP.NET Core · Marten · PostgreSQL · MailKit**  
 [Release v1.0.0](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE/releases/tag/v1.0.0) · compilación y análisis de dependencias verificados
 
-### [JAZA · Portal de consultoría para restaurantes](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes)
-Proyecto de portafolio para gestionar solicitudes de cotización y propuestas versionadas desde un panel privado.
-
-**Java 21 · Spring Boot · Angular · PostgreSQL · Docker Compose**  
-[Versión 1.0.0](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/tree/v1.0.0) · Demo local
-
 ### [SoundFlow AI · Búsqueda semántica de música](https://github.com/MiguelArbelaez0/SOUNDFLOW-PRO)
 Buscador de canciones por significado usando embeddings y búsqueda vectorial.
 
@@ -48,6 +42,8 @@ App móvil con búsqueda en Open Library, favoritos locales y arquitectura por c
 [Release v1.0.0](https://github.com/MiguelArbelaez0/FLUTTER_BOOKS_CLEAN_BLOC/releases/tag/v1.0.0) · 23 pruebas aprobadas
 
 ## Otros proyectos
+
+- **Full Stack:** [JAZA](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes) — proyecto de portafolio para cotizaciones y propuestas, con Java, Spring Boot, Angular y PostgreSQL. Demo local.
 
 - **Full Stack:** [Quantum Core](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK) — prototipo académico para gestión de transacciones y estadísticas con React, Flask, Prisma y MySQL.
 - **Python:** [Mis Proyectos Python](https://github.com/MiguelArbelaez0/MisProyectosPython) — ejercicios organizados por etapas.
