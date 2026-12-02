@@ -18,12 +18,6 @@ Desarrollo aplicaciones web y APIs REST como parte de mis proyectos académicos 
 
 ## Proyectos destacados
 
-### [JAZA · Portal de consultoría para restaurantes](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes)
-Portal Full Stack para organizar el recorrido comercial de una consultoría gastronómica: solicitud pública, panel privado con notas internas, propuestas versionadas y aceptación que inicia una asesoría vinculada a la versión exacta aceptada.
-
-**Java 21 · Spring Boot · Spring Security · Spring Data JPA · Angular · TypeScript · PostgreSQL · Flyway · Docker Compose · OpenAPI · JUnit · Testcontainers · GitHub Actions**
-[Versión 1.0.0](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/tree/v1.0.0) · Demo local con datos ficticios.
-
 ### [VITALSYNC · Plataforma web de salud](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK)
 Aplicación académica Full Stack con portales para pacientes, médicos y administración, reservas, autorización por rol y videoconsultas. Incluye pagos simulados; no es un producto médico oficial.
 
@@ -49,6 +43,12 @@ App móvil con búsqueda en Open Library, favoritos locales y arquitectura por c
 
 ## Otros proyectos
 
+- **Full Stack:** [JAZA](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes) — proyecto de portafolio para cotizaciones y propuestas, con Java, Spring Boot, Angular y PostgreSQL. Demo local.
 - **Full Stack:** [Quantum Core](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK) — prototipo académico para gestión de transacciones y estadísticas con React, Flask, Prisma y MySQL.
 - **Python:** [Mis Proyectos Python](https://github.com/MiguelArbelaez0/MisProyectosPython) — ejercicios organizados por etapas.
 - **Flutter:** [Sazón](https://github.com/MiguelArbelaez0/FLUTTER_RECIPES_CLEAN_STREAMS) — recetas con BLoC y Streams; [Finance](https://github.com/MiguelArbelaez0/FLUTTER_FINANCE_CLEAN_BLOC) — finanzas locales con Hive; [E-Commerce](https://github.com/MiguelArbelaez0/ECOMMERCE) — catálogo y carrito de demostración. Cada app tiene release v1.0.0.
+
+## Formación
+
+- **Ingeniería de Sistemas** — Fundación Universitaria CEIPA (en curso).
+- **Misión TIC 2022** — Universidad de Caldas. Diplomado en Habilidades en Programación con énfasis en aplicaciones móviles (800 horas).
