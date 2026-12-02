@@ -9,8 +9,9 @@ Desarrollo aplicaciones web y APIs REST como parte de mis proyectos académicos 
 
 ## Lo que puedo aportar
 
-- **Full Stack y backend:** Java, Spring Boot, Angular, React, TypeScript, ASP.NET Core y APIs REST.
-- **Python e IA:** Python, FastAPI, Flask y búsqueda semántica con Sentence Transformers.
+- **Backend:** APIs REST con Java y Spring Boot, Python y FastAPI, y C# y ASP.NET Core.
+- **Frontend:** Angular, React y TypeScript.
+- **Python e IA:** Flask y búsqueda semántica con Sentence Transformers.
 - **Datos e infraestructura:** PostgreSQL, MySQL, Supabase, Docker y persistencia relacional/documental.
 - **Aplicaciones móviles:** Flutter, Dart, BLoC/Cubit, Clean Architecture e integración con APIs.
 - **Prácticas de desarrollo:** control de acceso, validación, pruebas automatizadas, Git y CI.
@@ -56,7 +57,7 @@ App móvil con búsqueda en Open Library, favoritos locales y arquitectura por c
 ## Formación
 
 - **Ingeniería de Sistemas** — Fundación Universitaria CEIPA (en curso).
-- **Misión TIC 2022** — Universidad de Caldas.
+- **Misión TIC 2022** — Universidad de Caldas. Diplomado en Habilidades en Programación con énfasis en aplicaciones móviles (800 horas).
 
 ---
 *Medellín, Colombia · Contacto: [LinkedIn](https://www.linkedin.com/in/miguel-arbel%C3%A1ez-vallejo-57719542b/) · [Correo](mailto:arbelaezvallejomiguel@gmail.com)*
