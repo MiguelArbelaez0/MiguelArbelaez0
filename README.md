@@ -21,8 +21,10 @@ Desarrollo aplicaciones web y APIs REST como parte de mis proyectos académicos 
 ### [VITALSYNC · Plataforma web de salud](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK)
 Aplicación académica Full Stack con portales para pacientes, médicos y administración, reservas, autorización por rol y videoconsultas. Incluye acceso con Google, videollamadas con LiveKit Cloud y pagos simulados.
 
+**Aporte en el [PR #3](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/pull/3):** ajusté el acceso anticipado a videoconsultas programadas para el paciente titular y el médico asignado. Se conservaron las comprobaciones de permisos y el bloqueo de citas cerradas o vencidas.
+
 **React · TypeScript · FastAPI · PostgreSQL · Docker · LiveKit**  
-[Versión v1.2.0](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/releases/tag/v1.2.0) · [Demo académica en Render](https://vitalsync-demo.onrender.com/login)
+[Versión v1.2.0](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/releases/tag/v1.2.0) · [Demo académica en Render](https://vitalsync-demo.onrender.com/login) · [Caso de estudio y demo breve](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK#caso-de-estudio-y-recorrido-de-la-demo)
 
 ### [Marten + Supabase · Verificación de correo](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE)
 API que genera códigos de verificación, guarda hashes en PostgreSQL y aplica expiración y límite de intentos.
@@ -43,7 +45,7 @@ App móvil con búsqueda en Open Library, favoritos locales y arquitectura por c
 
 ## Otros proyectos
 
-- **Full Stack:** [JAZA](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes) — proyecto de cotizaciones y propuestas con Spring Boot, Angular y PostgreSQL. [v1.2.1](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/releases/tag/v1.2.1) · [Portada pública en Netlify](https://jaza-consultoria-restaurantes.netlify.app/).
+- **Full Stack:** [JAZA](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes) — proyecto de cotizaciones y propuestas con Spring Boot, Angular y PostgreSQL. [v1.2.1](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/releases/tag/v1.2.1) · [Portada pública en Netlify](https://jaza-consultoria-restaurantes.netlify.app/) · [Caso de disponibilidad del contacto](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes#caso-de-estudio-disponibilidad-del-contacto).
 - **Full Stack:** [Quantum Core](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK) — prototipo académico para gestión de transacciones y estadísticas con React, Flask, Prisma y MySQL.
 - **Python:** [Mis Proyectos Python](https://github.com/MiguelArbelaez0/MisProyectosPython) — ejercicios organizados por etapas.
 - **Flutter:** [Sazón](https://github.com/MiguelArbelaez0/FLUTTER_RECIPES_CLEAN_STREAMS) — recetas con BLoC y Streams; [Finance](https://github.com/MiguelArbelaez0/FLUTTER_FINANCE_CLEAN_BLOC) — finanzas locales con Hive; [E-Commerce](https://github.com/MiguelArbelaez0/ECOMMERCE) — catálogo y carrito de demostración. Cada app tiene release v1.0.0.
