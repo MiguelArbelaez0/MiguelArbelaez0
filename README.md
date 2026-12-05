@@ -7,11 +7,11 @@ Desarrollo aplicaciones web y APIs REST como parte de mis proyectos académicos 
 
 [**Portafolio**](https://miguel-arbelaez-portfolio.onrender.com/) · [**LinkedIn**](https://www.linkedin.com/in/miguel-arbel%C3%A1ez-vallejo-57719542b/) · [**Correo**](mailto:arbelaezvallejomiguel@gmail.com) · [**GitHub**](https://github.com/MiguelArbelaez0)
 
-## Lo que puedo aportar
+## Tecnologías y prácticas de desarrollo
 
-- **Backend:** APIs REST con Java y Spring Boot, Python y FastAPI, y C# y ASP.NET Core.
+- **Backend:** APIs REST con Java y Spring Boot, Python con FastAPI y Flask, y C# con ASP.NET Core.
 - **Frontend:** Angular, React y TypeScript.
-- **Python e IA:** Flask y búsqueda semántica con Sentence Transformers.
+- **Búsqueda semántica:** embeddings con Sentence Transformers y búsqueda vectorial con pgvector.
 - **Datos e infraestructura:** PostgreSQL, MySQL, Supabase, Docker y persistencia relacional/documental.
 - **Aplicaciones móviles:** Flutter, Dart, BLoC/Cubit, Clean Architecture e integración con APIs.
 - **Prácticas de desarrollo:** control de acceso, validación, pruebas automatizadas, Git y CI.
@@ -19,10 +19,10 @@ Desarrollo aplicaciones web y APIs REST como parte de mis proyectos académicos 
 ## Proyectos destacados
 
 ### [VITALSYNC · Plataforma web de salud](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK)
-Aplicación académica Full Stack con portales para pacientes, médicos y administración, reservas, autorización por rol y videoconsultas. Incluye pagos simulados; no es un producto médico oficial.
+Aplicación académica Full Stack con portales para pacientes, médicos y administración, reservas, autorización por rol y videoconsultas. Incluye acceso con Google, videollamadas con LiveKit Cloud y pagos simulados.
 
 **React · TypeScript · FastAPI · PostgreSQL · Docker · LiveKit**  
-[Release v1.1.0](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/releases/tag/v1.1.0) · CI de frontend y backend aprobada
+[Versión v1.2.0](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/releases/tag/v1.2.0) · [Demo académica en Render](https://vitalsync-demo.onrender.com/login)
 
 ### [Marten + Supabase · Verificación de correo](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE)
 API que genera códigos de verificación, guarda hashes en PostgreSQL y aplica expiración y límite de intentos.
@@ -38,7 +38,7 @@ Buscador de canciones por significado usando embeddings y búsqueda vectorial.
 ### [Libris · Catálogo de libros para Flutter](https://github.com/MiguelArbelaez0/FLUTTER_BOOKS_CLEAN_BLOC)
 App móvil con búsqueda en Open Library, favoritos locales y arquitectura por capas.
 
-**Flutter · Dart · Cubit · SharedPreferences**  
+**Flutter · Dart · Cubit · package:http · SharedPreferences**  
 [Release v1.0.0](https://github.com/MiguelArbelaez0/FLUTTER_BOOKS_CLEAN_BLOC/releases/tag/v1.0.0) · 23 pruebas aprobadas
 
 ## Otros proyectos
