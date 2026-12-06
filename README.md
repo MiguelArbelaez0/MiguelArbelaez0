@@ -27,11 +27,11 @@ Aplicación académica Full Stack con portales para pacientes, médicos y admini
 
 ### [JAZA · Consultoría para restaurantes](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes)
 
-Desarrollé un portal para que una consultora registre solicitudes, prepare propuestas y dé inicio a una asesoría. El cliente puede aceptar la versión vigente. Probé que dos aceptaciones simultáneas generan una sola asesoría.
+Proyecto personal para gestionar cotizaciones de una consultora. El portal registra solicitudes del formulario y consultas de WhatsApp. El equipo prepara propuestas versionadas y el cliente puede aceptar la versión vigente para iniciar la asesoría. Las pruebas de integración verifican que dos aceptaciones simultáneas generen una sola asesoría.
 
 **Java · Spring Boot · Angular · PostgreSQL · Docker · Testcontainers**
 
-[Ver cómo funciona](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes#recorrido-del-portal-en-im%C3%A1genes) · [Portada de JAZA](https://jaza-consultoria-restaurantes.netlify.app/) · [Caso de disponibilidad del contacto](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes#caso-de-estudio-disponibilidad-del-contacto)
+[Versión v1.3.0](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/releases/tag/v1.3.0) · [Ver cómo funciona](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes#recorrido-del-portal-en-im%C3%A1genes) · [Portada de JAZA](https://jaza-consultoria-restaurantes.netlify.app/) · [Caso de disponibilidad del contacto](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes#caso-de-estudio-disponibilidad-del-contacto)
 
 ### [Marten + Supabase · Verificación de correo](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE)
 API que genera códigos de verificación, guarda hashes en PostgreSQL y aplica expiración y límite de intentos.
