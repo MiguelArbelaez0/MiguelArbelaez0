@@ -16,12 +16,12 @@ endobj
 endobj
 3 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R ]
-/Contents 20 0 R
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R ]
+/Contents 21 0 R
 /MediaBox [ 0 0 595.2756 841.8898 ]
 /Parent 2 0 R
 /Resources <<
-/Font 21 0 R
+/Font 22 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -38,7 +38,7 @@ endobj
 /URI (mailto\072arbelaezvallejomiguel\100gmail\056com)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 39 714 127.91 727 ]
+/Rect [ 39 714 191.8346 727 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -240,7 +240,21 @@ endobj
 endobj
 20 0 obj
 <<
-/Length 8272
+/Type /Annot
+/Subtype /Link
+/Rect [ 227 242 369.551 255 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057MiguelArbelaez0\057QUANTUM\055CORE\055FULLSTACK\057pull\0572)
+>>
+/P 3 0 R
+>>
+endobj
+21 0 obj
+<<
+/Length 8431
 >>
 stream
 1 0 0 1 0 0 cm
@@ -283,7 +297,7 @@ BT
 ET
 BT
 1 0 0 1 220 721 Tm
-(DESARROLLADOR FULL STACK) Tj
+(DESARROLLADOR FULL STACK \267 BACKEND) Tj
 T*
 ET
 0.098039 0.172549 0.254902 rg
@@ -318,12 +332,12 @@ T*
 ET
 0.098039 0.172549 0.254902 rg
 BT
-/F2 10 Tf
+/F2 9.4 Tf
 12 TL
 ET
 BT
 1 0 0 1 39 717 Tm
-(Correo electr\363nico) Tj
+(arbelaezvallejomiguel\100gmail\056com) Tj
 T*
 ET
 0.098039 0.172549 0.254902 rg
@@ -791,7 +805,7 @@ BT
 ET
 BT
 1 0 0 1 227 292 Tm
-(Prototipo acad\351mico full stack con una API REST para registrar) Tj
+(API de movimientos y saldos en COP\056 Docker Compose crea la) Tj
 T*
 ET
 0.098039 0.172549 0.254902 rg
@@ -801,7 +815,7 @@ BT
 ET
 BT
 1 0 0 1 227 277 Tm
-(transacciones y consultar estad\355sticas\056) Tj
+(base desde cero y CI comprueba los datos tras reiniciar MySQL\056) Tj
 T*
 ET
 0.098039 0.172549 0.254902 rg
@@ -811,7 +825,7 @@ BT
 ET
 BT
 1 0 0 1 227 260 Tm
-(React\054 Vite\054 Python\054 Flask\054 Prisma y MySQL) Tj
+(React\054 Vite\054 Flask\054 Prisma\054 MySQL y Docker Compose) Tj
 T*
 ET
 0.098039 0.172549 0.254902 rg
@@ -948,16 +962,24 @@ BT
 (Finance) Tj
 T*
 ET
+q
+0.1 0.25 0.4 rg
+BT
+/F2 9 Tf
+1 0 0 1 227 245 Tm
+(Ver instalaci\363n y pruebas \050PR \0432\051) Tj
+ET
+Q
 
 endstream
 endobj
-21 0 obj
+22 0 obj
 <<
-/F1 22 0 R
-/F2 23 0 R
+/F1 23 0 R
+/F2 24 0 R
 >>
 endobj
-22 0 obj
+23 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -966,7 +988,7 @@ endobj
 /Type /Font
 >>
 endobj
-23 0 obj
+24 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -975,53 +997,54 @@ endobj
 /Type /Font
 >>
 endobj
-24 0 obj
+25 0 obj
 <<
-/Author (anonymous)
+/Author (Miguel Arbel\341ez Vallejo)
 /CreationDate (D\07220261205223302\05505\04700\047)
 /Creator (anonymous)
 /Keywords ()
 /ModDate (D\07220261205223302\05505\04700\047)
 /Producer (ReportLab PDF Library \055 \050opensource\051)
 /Subject (unspecified)
-/Title (Miguel Arbel\341ez Vallejo \174 Desarrollador Full Stack)
+/Title (Miguel Arbel\341ez Vallejo \174 Desarrollo Full Stack y Backend)
 /Trapped /False
 >>
 endobj
 xref
-0 25
+0 26
 0000000000 65535 f 
 0000000015 00000 n 
 0000000083 00000 n 
 0000000142 00000 n 
-0000000461 00000 n 
-0000000642 00000 n 
-0000000824 00000 n 
-0000001063 00000 n 
-0000001267 00000 n 
-0000001478 00000 n 
-0000001675 00000 n 
-0000001899 00000 n 
-0000002139 00000 n 
-0000002347 00000 n 
-0000002565 00000 n 
-0000002771 00000 n 
-0000003026 00000 n 
-0000003246 00000 n 
-0000003442 00000 n 
-0000003667 00000 n 
-0000003889 00000 n 
-0000012214 00000 n 
-0000012258 00000 n 
-0000012366 00000 n 
-0000012479 00000 n 
+0000000468 00000 n 
+0000000651 00000 n 
+0000000833 00000 n 
+0000001072 00000 n 
+0000001276 00000 n 
+0000001487 00000 n 
+0000001684 00000 n 
+0000001908 00000 n 
+0000002148 00000 n 
+0000002356 00000 n 
+0000002574 00000 n 
+0000002780 00000 n 
+0000003035 00000 n 
+0000003255 00000 n 
+0000003451 00000 n 
+0000003676 00000 n 
+0000003898 00000 n 
+0000004138 00000 n 
+0000012622 00000 n 
+0000012666 00000 n 
+0000012774 00000 n 
+0000012887 00000 n 
 trailer
 <<
-/Size 25
+/Size 26
 /Root 1 0 R
-/Info 24 0 R
+/Info 25 0 R
 /ID [ <293e336341d826fabe173e5ed2e128a3> <293e336341d826fabe173e5ed2e128a3> ]
 >>
 startxref
-12817
+13249
 %%EOF

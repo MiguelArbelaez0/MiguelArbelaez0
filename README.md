@@ -25,22 +25,16 @@ Aplicación académica Full Stack con portales para pacientes, médicos y admini
 **React · TypeScript · FastAPI · PostgreSQL · Docker · LiveKit**  
 [Versión v1.2.0](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/releases/tag/v1.2.0) · [Demo académica en Render](https://vitalsync-demo.onrender.com/login) · [Caso de estudio y demo breve](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK#caso-de-estudio-y-recorrido-de-la-demo)
 
-### [JAZA · Consultoría para restaurantes](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes)
-
-Proyecto personal para gestionar cotizaciones de una consultora. El portal registra solicitudes del formulario y consultas de WhatsApp. El equipo prepara propuestas versionadas y el cliente puede aceptar la versión vigente para iniciar la asesoría. Las pruebas de integración verifican que dos aceptaciones simultáneas generen una sola asesoría.
-
-**Java · Spring Boot · Angular · PostgreSQL · Docker · Testcontainers**
-
-[Versión v1.3.0](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/releases/tag/v1.3.0) · [Ver cómo funciona](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes#recorrido-del-portal-en-im%C3%A1genes) · [Portada de JAZA](https://jaza-consultoria-restaurantes.netlify.app/) · [Caso de disponibilidad del contacto](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes#caso-de-estudio-disponibilidad-del-contacto)
-
-### [Marten + Supabase · Verificación de correo](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE)
+### [API de verificación de correo · .NET](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE)
 API que genera códigos de verificación, guarda hashes en PostgreSQL y aplica expiración y límite de intentos.
 
 **C# · .NET 10 · ASP.NET Core · Marten · PostgreSQL · MailKit**  
 [Release v1.0.0](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE/releases/tag/v1.0.0) · compilación y análisis de dependencias verificados
 
 ### [Quantum Core · Gestión de transacciones](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK)
-Prototipo académico full stack para registrar y consultar transacciones, con operaciones CRUD y estadísticas.
+Aplicación académica para registrar créditos, débitos y transferencias y consultar el saldo en pesos colombianos. Docker Compose levanta una base MySQL vacía y aplica la migración. Una prueba en GitHub Actions crea y edita movimientos, reinicia los servicios y comprueba que los datos se conservan.
+
+[Instalación desde cero](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK#instalar-desde-cero) · [Pruebas de integración](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK/actions/workflows/checks.yml)
 
 **React · Vite · Python · Flask · Prisma · MySQL · Docker**
 
@@ -51,7 +45,10 @@ Buscador de canciones por significado usando embeddings y búsqueda vectorial.
 
 ## Otros proyectos
 
+- [JAZA v1.3.0](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/releases/tag/v1.3.0) · Proyecto personal de cotizaciones para restaurantes con Angular, Spring Boot y PostgreSQL. Registra consultas de WhatsApp y permite versionar y aceptar propuestas.
+
 - **Python:** [Mis Proyectos Python](https://github.com/MiguelArbelaez0/MisProyectosPython) — ejercicios organizados por etapas.
+
 ### Aplicaciones móviles con Flutter y Dart
 
 - [Libris](https://github.com/MiguelArbelaez0/FLUTTER_BOOKS_CLEAN_BLOC) — catálogo de Open Library con Cubit, `package:http` y favoritos locales. [Versión v1.0.0](https://github.com/MiguelArbelaez0/FLUTTER_BOOKS_CLEAN_BLOC/releases/tag/v1.0.0).
