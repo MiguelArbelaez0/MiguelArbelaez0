@@ -13,7 +13,6 @@ Desarrollo aplicaciones web y APIs REST como parte de mis proyectos académicos 
 - **Frontend:** Angular, React y TypeScript.
 - **Búsqueda semántica:** embeddings con Sentence Transformers y búsqueda vectorial con pgvector.
 - **Datos e infraestructura:** PostgreSQL, MySQL, Supabase, Docker y persistencia relacional/documental.
-- **Aplicaciones móviles:** Flutter, Dart, BLoC/Cubit, Clean Architecture e integración con APIs.
 - **Prácticas de desarrollo:** control de acceso, validación, pruebas automatizadas, Git y CI.
 
 ## Proyectos destacados
@@ -32,23 +31,26 @@ API que genera códigos de verificación, guarda hashes en PostgreSQL y aplica e
 **C# · .NET 10 · ASP.NET Core · Marten · PostgreSQL · MailKit**  
 [Release v1.0.0](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE/releases/tag/v1.0.0) · compilación y análisis de dependencias verificados
 
+### [Quantum Core · Gestión de transacciones](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK)
+Prototipo académico full stack para registrar y consultar transacciones, con operaciones CRUD y estadísticas.
+
+**React · Vite · Python · Flask · Prisma · MySQL · Docker**
+
 ### [SoundFlow AI · Búsqueda semántica de música](https://github.com/MiguelArbelaez0/SOUNDFLOW-PRO)
 Buscador de canciones por significado usando embeddings y búsqueda vectorial.
 
 **Python · Sentence Transformers · Streamlit · Supabase pgvector**
 
-### [Libris · Catálogo de libros para Flutter](https://github.com/MiguelArbelaez0/FLUTTER_BOOKS_CLEAN_BLOC)
-App móvil con búsqueda en Open Library, favoritos locales y arquitectura por capas.
-
-**Flutter · Dart · Cubit · package:http · SharedPreferences**  
-[Release v1.0.0](https://github.com/MiguelArbelaez0/FLUTTER_BOOKS_CLEAN_BLOC/releases/tag/v1.0.0) · 23 pruebas aprobadas
-
 ## Otros proyectos
 
 - **Full Stack:** [JAZA](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes) — proyecto de cotizaciones y propuestas con Spring Boot, Angular y PostgreSQL. [v1.2.1](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/releases/tag/v1.2.1) · [Portada pública en Netlify](https://jaza-consultoria-restaurantes.netlify.app/) · [Caso de disponibilidad del contacto](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes#caso-de-estudio-disponibilidad-del-contacto).
-- **Full Stack:** [Quantum Core](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK) — prototipo académico para gestión de transacciones y estadísticas con React, Flask, Prisma y MySQL.
 - **Python:** [Mis Proyectos Python](https://github.com/MiguelArbelaez0/MisProyectosPython) — ejercicios organizados por etapas.
-- **Flutter:** [Sazón](https://github.com/MiguelArbelaez0/FLUTTER_RECIPES_CLEAN_STREAMS) — recetas con BLoC y Streams; [Finance](https://github.com/MiguelArbelaez0/FLUTTER_FINANCE_CLEAN_BLOC) — finanzas locales con Hive; [E-Commerce](https://github.com/MiguelArbelaez0/ECOMMERCE) — catálogo y carrito de demostración. Cada app tiene release v1.0.0.
+### Aplicaciones móviles con Flutter y Dart
+
+- [Libris](https://github.com/MiguelArbelaez0/FLUTTER_BOOKS_CLEAN_BLOC) — catálogo de Open Library con Cubit, `package:http` y favoritos locales. [Versión v1.0.0](https://github.com/MiguelArbelaez0/FLUTTER_BOOKS_CLEAN_BLOC/releases/tag/v1.0.0).
+- [Sazón](https://github.com/MiguelArbelaez0/FLUTTER_RECIPES_CLEAN_STREAMS) — catálogo de recetas con BLoC y Streams.
+- [Finance](https://github.com/MiguelArbelaez0/FLUTTER_FINANCE_CLEAN_BLOC) — finanzas personales con almacenamiento local en Hive.
+- [E-Commerce](https://github.com/MiguelArbelaez0/ECOMMERCE) — catálogo y carrito de demostración con persistencia local.
 
 ## Formación
 
