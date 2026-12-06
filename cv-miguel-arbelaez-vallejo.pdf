@@ -1,203 +1,1095 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 28 0 R ]
+/Contents 20 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 21 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (mailto:arbelaezvallejomiguel@gmail.com)
->> /Border [ 0 0 0 ] /Rect [ 39 714 127.91 727 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (mailto\072arbelaezvallejomiguel\100gmail\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 39 714 127.91 727 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 5 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/MiguelArbelaez0)
->> /Border [ 0 0 0 ] /Rect [ 39 695 72.33 708 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057MiguelArbelaez0)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 39 695 72.33 708 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 6 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.linkedin.com/in/miguel-arbel%C3%A1ez-vallejo-57719542b/)
->> /Border [ 0 0 0 ] /Rect [ 39 676 80.12 689 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056linkedin\056com\057in\057miguel\055arbel\045C3\045A1ez\055vallejo\05557719542b\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 39 676 80.12 689 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 7 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://miguel-arbelaez-portfolio.onrender.com/)
->> /Border [ 0 0 0 ] /Rect [ 39 657 85.67 670 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057miguel\055arbelaez\055portfolio\056onrender\056com\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 39 657 85.67 670 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 8 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK)
->> /Border [ 0 0 0 ] /Rect [ 227 547 451.378 561 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057MiguelArbelaez0\057VITALSYNC\055FULLSTACK)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 227 547 451.378 561 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 9 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://vitalsync-demo.onrender.com/login)
->> /Border [ 0 0 0 ] /Rect [ 227 480 360.38 493 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057vitalsync\055demo\056onrender\056com\057login)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 227 480 360.38 493 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/pull/3)
->> /Border [ 0 0 0 ] /Rect [ 227 465 254.79 478 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057MiguelArbelaez0\057VITALSYNC\055FULLSTACK\057pull\0573)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 227 465 254.79 478 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 11 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://raw.githubusercontent.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/develop/docs/demo/vitalsync-demo.mp4)
->> /Border [ 0 0 0 ] /Rect [ 227 434 380.93 447 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057raw\056githubusercontent\056com\057MiguelArbelaez0\057VITALSYNC\055FULLSTACK\057develop\057docs\057demo\057vitalsync\055demo\056mp4)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 227 434 380.93 447 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 12 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/MiguelArbelaez0/MARTEN_SUPABASE)
->> /Border [ 0 0 0 ] /Rect [ 227 397 412.251 411 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057MiguelArbelaez0\057MARTEN\137SUPABASE)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 227 397 412.251 411 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 13 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK)
->> /Border [ 0 0 0 ] /Rect [ 227 308 446.472 322 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057MiguelArbelaez0\057QUANTUM\055CORE\055FULLSTACK)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 227 308 446.472 322 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 14 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/MiguelArbelaez0/SOUNDFLOW-PRO)
->> /Border [ 0 0 0 ] /Rect [ 227 219 476.425 233 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057MiguelArbelaez0\057SOUNDFLOW\055PRO)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 227 219 476.425 233 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 15 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes)
->> /Border [ 0 0 0 ] /Rect [ 227 106 283.69 119 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057MiguelArbelaez0\057jaza\055gestion\055restaurantes)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 227 106 253 119 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 16 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/MiguelArbelaez0/FLUTTER_BOOKS_CLEAN_BLOC)
->> /Border [ 0 0 0 ] /Rect [ 227 44 254.23 57 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057MiguelArbelaez0\057FLUTTER\137BOOKS\137CLEAN\137BLOC)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 227 44 254.23 57 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 17 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/MiguelArbelaez0/ECOMMERCE)
->> /Border [ 0 0 0 ] /Rect [ 276 44 337.68 57 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057MiguelArbelaez0\057ECOMMERCE)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 276 44 337.68 57 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 18 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/MiguelArbelaez0/FLUTTER_RECIPES_CLEAN_STREAMS)
->> /Border [ 0 0 0 ] /Rect [ 354 44 383.45 57 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057MiguelArbelaez0\057FLUTTER\137RECIPES\137CLEAN\137STREAMS)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 354 44 383.45 57 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 19 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/MiguelArbelaez0/FLUTTER_FINANCE_CLEAN_BLOC)
->> /Border [ 0 0 0 ] /Rect [ 404 44 441.79 57 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057MiguelArbelaez0\057FLUTTER\137FINANCE\137CLEAN\137BLOC)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 404 44 441.79 57 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 20 0 obj
-<<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 
-  14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R ] /Contents 24 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 23 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
->>
+[ 26 0 R 27 0 R ]
 endobj
 21 0 obj
 <<
-/PageMode /UseNone /Pages 23 0 R /Type /Catalog
+/F1 22 0 R
+/F1-0 25 0 R
+/F2 23 0 R
 >>
 endobj
 22 0 obj
 <<
-/Author (anonymous) /CreationDate (D:20261205223302-05'00') /Creator (anonymous) /Keywords () /ModDate (D:20261205223302-05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (unspecified) /Title (Miguel Arbel\341ez Vallejo | Desarrollador Full Stack) /Trapped /False
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 23 0 obj
 <<
-/Count 1 /Kids [ 20 0 R ] /Type /Pages
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 24 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2201
+/Author (anonymous)
+/CreationDate (D\07220261205223302\05505\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261205223302\05505\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (Miguel Arbel\341ez Vallejo \174 Desarrollador Full Stack)
+/Trapped /False
+>>
+endobj
+25 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+26 0 obj
+<<
+/Length 8297
 >>
 stream
-Gatm<gMZ%0&:Ml+%'VCuW2_7KP4bdKP4bsk]9]lj$bnA.j(0Ht.S4od@R%RLWAmYb9jiJWi#&m[B/jrlF(Psd&-+Jh<=<bO_TtjX."q-ld);PA\V<Ouj_#`oP77A*&dR)(r%+6_@1)"5`?7hs9ECt%Usmhc:9uAT!Y7M#q*>dh/--jG?i+7EVN]XrKsD-8+G;-Pr%O*D5U\aE(kMZ"LF_C`#[sf_MLs6NlZ.(d5o9ffVAYUMI!<36q6X6k^:R^QpJHGV^OHdU+&Ms0T=N<Z*#OmSk3M^"_r_[q-o0b=rT&GZKudAb08b.dgT9$&I'\IeVtCsc17rtW1[PG#1l*pV;&[H<%"/!lK]cbCcHR5/Paqk1gYA(iXP@&g)Z^;)mI8krj,"4"WCbS*UGuj,b]q%[H\ri\7#?Kj0hrlY!CW@<<g[2/UfS.)C.#pn+<3p>.OFdc&i!R0G;)TH2)$sg^$kD1g)Vu^VX0Gp/*>3!@MurB6K&1+;!sL78JE-0n+5kqH8X%3Mo)1RaBl,e>Wi^#];&l+=ZV#I8*iOh$-E`sc+3CQ4/gJqGn.*VOhk41WUfH!K4T\sUBe,L*r'r;&dHFd/*RU![0b_BMUGc_ib1H/i(U[U#-q;[B8=4;_LilFQ%B%ZTd)uPBW'W+@ko(*2HJUAbU85ne<WaM&>])4mD80trY9j:n$+,J_.&mk!LD"""V2*<KBt>L'-V<f#ufJfO9-Bu)lc#foBMGD%lPG:qHCC]M5HS7-'>4e9OZ)"O>+Idjg+GGJaJuNc0dK^XnGU/h75U83:_11%YR\'FD&Ti'.BeYUii)kE9-GmB/Qijl'_$td3B6d.P*!&fj_A6*?rMsE!o-_#_OgcT-1=:NuM9_g)Za%;52lE3?G5+bqrf6q_1TM)?fPt$`CfLCbVL@=6!IsD2+Mu9A^a"b!K=QB\2_hf,P'Kp\:>K&/#;&3<W"BNS4_g&@alcUuDgV;2j-0QIIX"@W*(N)Hu*WE^h=])YQ]@nhQB3N\P2S8W"XZkhJ:]0Q5>G);cY<)r?9W$;#!_k'""6Y1Bi5D3g)h[COK4Q\F?LR#+gs$`Wuk@]"r.e,Ru%blMlcI@(\)L#>\Ch)Z6u,;!9Dr?u,?CCW]>X/rCiK#%^5+)\&^B98)_q5Y`l&lqj<S_-FG<%2#8p\[Pg1GS1u+%W6<"C0nhPI@;&QS>rBB^?$G&X"qt.8f+^E_Y&.S1D%[c#8MC\LCq#d,Sh(hcqSZhZA*BXB/uI/q1F%_,m"$KluE=d[KZ_1YF_`K-TqS5B%P933nfugL*2*L_cWG)&l0T,)J9gks7g-9-oqOE<1YM*oO%BP3\aNF_fK*2k1s.o%uuO[q`$5iIPah;XUVVB_Y/2PA^T3GG_9$3)(X\MUcGs(gp(!j<IYYCO#<J*ug!T=_LQ6r\?cm_2bag#a]5HfX>tm/oh]X,WXPcm8iI-!,8#aKUGSGVd"1s"kMRQ\C+QLJ>,Ys3&'Pl>Q%rXfll@Lf>_qCQLqt3brnG!,8'Rae8*gJFZg_JJF>8M;>Qg=HU3Ypp>;\i893osc(tZSgWBGAVe'KRfWp]Z=8H%V3,)q?6:^)ANf-XhC35G`C4)9NY3A5R(VphHd$dU@ak4<lA,4d[nlJ?#aiOS-iiT&7\FjbSp,)lNB6M7j%kC[<rBPn;UB]hW"r=]0en*gf:!>0KhKb2!>I3IZEBu^s`Bk/[??T_,>>1NIoYN'WXi$43UL/>k<8SU=p^/rJWb62tJXOHAeM0g/+--2F/%FSrFt^uYLPNTX5Up#%)Ue6d_hggZC'\jQ;@+o0H8Wjr([$MRSiW#7,*d.(Q<HU8m7-'EL`F%SY>gY5]'X2\[M;cM=AqO>:Ri%A$uJH@hQqO]n1Tm,i%&($UGS3bp8#\N8ZUC:0&T3#\)obU?+:/ibE9Ru_<YE.\E:XB.EoeBkj,1*[jbfEJ$'ce]dIqsftk(07H;*MdT3i`^4rC`b(AWmAbo7b9!g>5Kb=NtNSXgR\iI'R5cK%.jdTQ.S.u?Y9=faulk2mL_Pq<BNQ)iL;slOIS:n;f7Z%7O5!S,Ck>j/ZLPa*Rq_PD=hbPKPTUSs5le=(8':"e<>`T6b[$X!\P[DSL=$7K!k]==@WfgoJ>;s5n7bl:oE4&M#$H/7[28'f*]!@eP:NdO=c$7tU;-fn*?JUOYP:,)grnFeH8!YO=amtTMb[.df=8r85O]Q2~>endstream
+q
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.921569 0.945098 0.968627 rg
+n
+26 27 173 787.8898 re
+f*
+0.090196 0.168627 0.262745 rg
+n
+199 702 370.2756 112.8898 re
+f*
+1 1 1 rg
+BT
+/F2 25 Tf
+30 TL
+ET
+BT
+1 0 0 1 220 779 Tm
+(MIGUEL ARBEL\301EZ) Tj
+T*
+ET
+1 1 1 rg
+BT
+/F2 25 Tf
+30 TL
+ET
+BT
+1 0 0 1 220 750 Tm
+(VALLEJO) Tj
+T*
+ET
+1 1 1 rg
+BT
+/F2 13 Tf
+15.6 TL
+ET
+BT
+1 0 0 1 220 721 Tm
+(DESARROLLADOR FULL STACK) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 12 Tf
+14.4 TL
+ET
+BT
+1 0 0 1 39 779 Tm
+(CONTACTO) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 754 Tm
+(Medell\355n\054 Colombia) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 736 Tm
+(\05357 310 397 1727) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 717 Tm
+(Correo electr\363nico) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 698 Tm
+(GitHub) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 679 Tm
+(LinkedIn) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 660 Tm
+(Portafolio) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 12 Tf
+14.4 TL
+ET
+BT
+1 0 0 1 39 635 Tm
+(HABILIDADES) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 611 Tm
+(Backend) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 596 Tm
+(Java\054 Spring Boot\054 Python\054) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 583 Tm
+(FastAPI\054 Flask\054 C\043\054 \056NET y APIs) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 570 Tm
+(REST) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 533 Tm
+(Frontend) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 518 Tm
+(Angular\054 React y TypeScript) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 481 Tm
+(Datos) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 466 Tm
+(PostgreSQL\054 MySQL\054 Supabase) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 453 Tm
+(y Flyway) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 416 Tm
+(Herramientas) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 401 Tm
+(Git\054 Docker\054 OpenAPI\054) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 388 Tm
+(Testcontainers y CI) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 12 Tf
+14.4 TL
+ET
+BT
+1 0 0 1 39 304 Tm
+(FORMACI\323N) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 281 Tm
+(Ingenier\355a de Sistemas) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 266 Tm
+(Fundaci\363n Universitaria CEIPA) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 251 Tm
+(Ene\056 2025 \055 Actualidad) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 221 Tm
+(Misi\363n TIC 2022 \267 800 horas) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 206 Tm
+(Universidad de Caldas\056) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 192 Tm
+(Diplomado en Habilidades en) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 178 Tm
+(Programaci\363n con \351nfasis en) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 39 164 Tm
+(aplicaciones m\363viles\056) Tj
+T*
+ET
+0.921569 0.945098 0.968627 rg
+n
+218 671 349 20 re
+f*
+0.098039 0.172549 0.254902 rg
+BT
+/F2 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 227 677 Tm
+(PERFIL PROFESIONAL) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 227 649 Tm
+(Estudiante de Ingenier\355a de Sistemas en CEIPA\056 Desarrollo) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 227 634 Tm
+(aplicaciones web y APIs REST con Java\054 Python y \056NET\056 Mi) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 227 619 Tm
+(experiencia pr\341ctica proviene de proyectos acad\351micos y) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 227 604 Tm
+(personales\056) Tj
+T*
+ET
+0.921569 0.945098 0.968627 rg
+n
+218 573 349 20 re
+f*
+0.098039 0.172549 0.254902 rg
+BT
+/F2 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 227 579 Tm
+(PROYECTOS DESTACADOS) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 227 550 Tm
+(VITALSYNC \174 Citas y videoconsultas v1\0562\0560) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 227 531 Tm
+(Plataforma acad\351mica con reservas\054 permisos por rol\054 acceso con) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 227 516 Tm
+(Google y videoconsultas con datos ficticios\056) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 227 499 Tm
+(React\054 TypeScript\054 FastAPI\054 PostgreSQL\054 Docker y LiveKit Cloud) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 227 483 Tm
+(Demo acad\351mica en Render) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 227 468 Tm
+(PR \0433) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 266 468 Tm
+(Habilit\351 el acceso anticipado para el paciente titular y el m\351dico) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 266 454 Tm
+(asignado\054 con verificaci\363n de permisos\056) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 227 437 Tm
+(Demo breve \05072 segundos\054 MP4\051) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 227 400 Tm
+(API de verificaci\363n de correo v1\0560\0560) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 227 381 Tm
+(API REST con c\363digos protegidos mediante hash\054 expiraci\363n y l\355mite) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 227 366 Tm
+(de intentos\056 Incluye env\355o por SMTP\056) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 227 349 Tm
+(C\043\054 ASP\056NET Core\054 Marten\054 PostgreSQL y MailKit) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 227 311 Tm
+(Quantum Core \174 Gesti\363n de transacciones) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 227 292 Tm
+(Prototipo acad\351mico full stack con una API REST para registrar) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 227 277 Tm
+(transacciones y consultar estad\355sticas\056) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 227 260 Tm
+(React\054 Vite\054 Python\054 Flask\054 Prisma y MySQL) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 227 222 Tm
+(SoundFlow AI \174 B\372squeda sem\341ntica de m\372sica) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 227 203 Tm
+(Buscador de canciones por significado mediante embeddings y) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 227 188 Tm
+(similitud vectorial\056) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 227 171 Tm
+(Python\054 Streamlit\054 Sentence Transformers y PostgreSQL con pgvector) Tj
+T*
+ET
+0.921569 0.945098 0.968627 rg
+n
+218 128 349 20 re
+f*
+0.098039 0.172549 0.254902 rg
+BT
+/F2 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 227 134 Tm
+(OTROS PROYECTOS) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 227 109 Tm
+(JAZA) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 227 94 Tm
+(Desarroll\351 con Angular\054 Spring Boot y PostgreSQL un portal de cotizaciones) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 227 81 Tm
+(con propuestas versionadas y aceptaci\363n sin duplicar asesor\355as\056) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 227 63 Tm
+(Flutter y Dart) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 227 47 Tm
+(Libris) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 276 47 Tm
+(E\055Commerce) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 354 47 Tm
+(Saz\363n) Tj
+T*
+ET
+0.098039 0.172549 0.254902 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 404 47 Tm
+(Finance) Tj
+T*
+ET
+
+Q
+
+endstream
+endobj
+27 0 obj
+<<
+/Length 221
+>>
+stream
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F1-0 10 Tf
+12 TL
+ET
+0.09 0.3 0.4 rg
+BT
+1 0 0 1 266 109 Tm
+(Ver c\363mo funciona) Tj
+T*
+ET
+0.09 0.3 0.4 RG
+0.5 w
+n
+266 107 m
+349.37 107 l
+S
+Q
+
+endstream
+endobj
+28 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 265 105 351.37 121 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057MiguelArbelaez0\057jaza\055gestion\055restaurantes\043recorrido\055del\055portal\055en\055im\045C3\045A1genes)
+>>
+/P 3 0 R
+>>
 endobj
 xref
-0 25
+0 29
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000493 00000 n 
-0000000660 00000 n 
-0000000860 00000 n 
-0000001040 00000 n 
-0000001230 00000 n 
-0000001406 00000 n 
-0000001603 00000 n 
-0000001845 00000 n 
-0000002032 00000 n 
-0000002226 00000 n 
-0000002411 00000 n 
-0000002607 00000 n 
-0000002800 00000 n 
-0000002978 00000 n 
-0000003176 00000 n 
-0000003371 00000 n 
-0000003698 00000 n 
-0000003768 00000 n 
-0000004075 00000 n 
-0000004136 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000468 00000 n 
+0000000649 00000 n 
+0000000831 00000 n 
+0000001070 00000 n 
+0000001274 00000 n 
+0000001485 00000 n 
+0000001682 00000 n 
+0000001906 00000 n 
+0000002190 00000 n 
+0000002398 00000 n 
+0000002616 00000 n 
+0000002822 00000 n 
+0000003039 00000 n 
+0000003259 00000 n 
+0000003455 00000 n 
+0000003680 00000 n 
+0000003902 00000 n 
+0000003936 00000 n 
+0000003993 00000 n 
+0000004101 00000 n 
+0000004214 00000 n 
+0000004552 00000 n 
+0000004660 00000 n 
+0000013010 00000 n 
+0000013283 00000 n 
 trailer
 <<
-/ID 
-[<293e336341d826fabe173e5ed2e128a3><293e336341d826fabe173e5ed2e128a3>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 22 0 R
-/Root 21 0 R
-/Size 25
+/Size 29
+/Root 1 0 R
+/Info 24 0 R
+/ID [ <293e336341d826fabe173e5ed2e128a3> <293e336341d826fabe173e5ed2e128a3> ]
 >>
 startxref
-6429
+13571
 %%EOF

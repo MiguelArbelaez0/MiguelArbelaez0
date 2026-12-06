@@ -25,6 +25,14 @@ Aplicación académica Full Stack con portales para pacientes, médicos y admini
 **React · TypeScript · FastAPI · PostgreSQL · Docker · LiveKit**  
 [Versión v1.2.0](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/releases/tag/v1.2.0) · [Demo académica en Render](https://vitalsync-demo.onrender.com/login) · [Caso de estudio y demo breve](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK#caso-de-estudio-y-recorrido-de-la-demo)
 
+### [JAZA · Consultoría para restaurantes](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes)
+
+Desarrollé un portal para que una consultora registre solicitudes, prepare propuestas y dé inicio a una asesoría. El cliente puede aceptar la versión vigente. Probé que dos aceptaciones simultáneas generan una sola asesoría.
+
+**Java · Spring Boot · Angular · PostgreSQL · Docker · Testcontainers**
+
+[Ver cómo funciona](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes#recorrido-del-portal-en-im%C3%A1genes) · [Portada de JAZA](https://jaza-consultoria-restaurantes.netlify.app/) · [Caso de disponibilidad del contacto](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes#caso-de-estudio-disponibilidad-del-contacto)
+
 ### [Marten + Supabase · Verificación de correo](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE)
 API que genera códigos de verificación, guarda hashes en PostgreSQL y aplica expiración y límite de intentos.
 
@@ -43,7 +51,6 @@ Buscador de canciones por significado usando embeddings y búsqueda vectorial.
 
 ## Otros proyectos
 
-- **Full Stack:** [JAZA](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes) — proyecto de cotizaciones y propuestas con Spring Boot, Angular y PostgreSQL. [v1.2.1](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/releases/tag/v1.2.1) · [Portada pública en Netlify](https://jaza-consultoria-restaurantes.netlify.app/) · [Caso de disponibilidad del contacto](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes#caso-de-estudio-disponibilidad-del-contacto).
 - **Python:** [Mis Proyectos Python](https://github.com/MiguelArbelaez0/MisProyectosPython) — ejercicios organizados por etapas.
 ### Aplicaciones móviles con Flutter y Dart
 
