@@ -5,7 +5,7 @@ Medellín, Colombia · Estudiante de Ingeniería de Sistemas en Fundación Unive
 
 Desarrollo aplicaciones web y APIs REST como parte de mis proyectos académicos y personales. He trabajado con Java y Spring Boot, Python y FastAPI, y C# y .NET en backend, y con Angular y React en frontend. En mis proyectos aplico control de acceso, persistencia de datos, pruebas y documentación.
 
-[**Portafolio**](https://miguel-arbelaez-portfolio.onrender.com/) · [**LinkedIn**](https://www.linkedin.com/in/miguel-arbel%C3%A1ez-vallejo-57719542b/) · [**Correo**](mailto:arbelaezvallejomiguel@gmail.com) · [**GitHub**](https://github.com/MiguelArbelaez0)
+[**Descargar CV (PDF)**](https://github.com/MiguelArbelaez0/MiguelArbelaez0/raw/refs/heads/main/cv-miguel-arbelaez-vallejo.pdf) · [**Portafolio**](https://miguel-arbelaez-portfolio.onrender.com/) · [**LinkedIn**](https://www.linkedin.com/in/miguel-arbel%C3%A1ez-vallejo-57719542b/) · [**Correo**](mailto:arbelaezvallejomiguel@gmail.com) · [**GitHub**](https://github.com/MiguelArbelaez0)
 
 ## Tecnologías y prácticas de desarrollo
 
@@ -48,9 +48,9 @@ Buscador de canciones por significado usando embeddings y búsqueda vectorial.
 ### Aplicaciones móviles con Flutter y Dart
 
 - [Libris](https://github.com/MiguelArbelaez0/FLUTTER_BOOKS_CLEAN_BLOC) — catálogo de Open Library con Cubit, `package:http` y favoritos locales. [Versión v1.0.0](https://github.com/MiguelArbelaez0/FLUTTER_BOOKS_CLEAN_BLOC/releases/tag/v1.0.0).
+- [E-Commerce](https://github.com/MiguelArbelaez0/ECOMMERCE) — catálogo y carrito de demostración con persistencia local.
 - [Sazón](https://github.com/MiguelArbelaez0/FLUTTER_RECIPES_CLEAN_STREAMS) — catálogo de recetas con BLoC y Streams.
 - [Finance](https://github.com/MiguelArbelaez0/FLUTTER_FINANCE_CLEAN_BLOC) — finanzas personales con almacenamiento local en Hive.
-- [E-Commerce](https://github.com/MiguelArbelaez0/ECOMMERCE) — catálogo y carrito de demostración con persistencia local.
 
 ## Formación
 
