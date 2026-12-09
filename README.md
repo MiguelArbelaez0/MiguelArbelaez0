@@ -29,19 +29,21 @@ Aplicación académica Full Stack con portales para pacientes, médicos y admini
 Implementé códigos de un solo uso con hash, vencimiento y límite de intentos. Las pruebas de integración comprueban que un código usado, vencido o bloqueado no permita verificar el correo.
 
 **C# · .NET 10 · ASP.NET Core · Marten · PostgreSQL · MailKit**  
-[Release v1.0.0](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE/releases/tag/v1.0.0) · [Pruebas de integración con PostgreSQL](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE/actions/workflows/verification.yml)
+[Versión v1.0.0](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE/releases/tag/v1.0.0) · [Pruebas de integración con PostgreSQL](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE/actions/workflows/verification.yml)
 
 ### [Quantum Core · Gestión de transacciones](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK)
 Aplicación académica para registrar créditos, débitos y transferencias y consultar el saldo en pesos colombianos. Docker Compose levanta una base MySQL vacía y aplica la migración. Una prueba en GitHub Actions crea y edita movimientos, reinicia los servicios y comprueba que los datos se conservan.
 
-[Instalación desde cero](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK#instalar-desde-cero) · [Pruebas de integración](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK/actions/workflows/checks.yml)
+[Versión v1.0.0](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK/releases/tag/v1.0.0) · [Instalación desde cero](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK#instalar-desde-cero) · [Pruebas de integración](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK/actions/workflows/checks.yml)
 
 **React · Vite · Python · Flask · Prisma · MySQL · Docker**
 
 ### [SoundFlow AI · Búsqueda semántica de música](https://github.com/MiguelArbelaez0/SOUNDFLOW-PRO)
-Buscador de canciones por significado usando embeddings y búsqueda vectorial.
+Implementé una búsqueda por significado con embeddings y pgvector. Cinco pruebas unitarias comprueban cómo el servicio filtra, ordena y limita los resultados.
 
-**Python · Sentence Transformers · Streamlit · Supabase pgvector**
+**Python · Sentence Transformers · Streamlit · Supabase · pgvector**
+
+[Versión v1.0.0](https://github.com/MiguelArbelaez0/SOUNDFLOW-PRO/releases/tag/v1.0.0) · [Pruebas de búsqueda](https://github.com/MiguelArbelaez0/SOUNDFLOW-PRO/blob/main/tests/test_song_service.py)
 
 ## Otros proyectos
 
