@@ -828,6 +828,14 @@ BT
 (React\054 Vite\054 Flask\054 Prisma\054 MySQL y Docker Compose) Tj
 T*
 ET
+q
+0.1 0.25 0.4 rg
+BT
+/F2 9 Tf
+1 0 0 1 227 245 Tm
+(Ver instalaci\363n y pruebas \050PR \0432\051) Tj
+ET
+Q
 0.098039 0.172549 0.254902 rg
 BT
 /F2 11 Tf
@@ -962,14 +970,6 @@ BT
 (Finance) Tj
 T*
 ET
-q
-0.1 0.25 0.4 rg
-BT
-/F2 9 Tf
-1 0 0 1 227 245 Tm
-(Ver instalaci\363n y pruebas \050PR \0432\051) Tj
-ET
-Q
 
 endstream
 endobj
@@ -1005,8 +1005,8 @@ endobj
 /Keywords ()
 /ModDate (D\07220261205223302\05505\04700\047)
 /Producer (ReportLab PDF Library \055 \050opensource\051)
-/Subject (unspecified)
-/Title (Miguel Arbel\341ez Vallejo \174 Desarrollo Full Stack y Backend)
+/Subject (APIs REST\054 aplicaciones web y proyectos acad\351micos y personales)
+/Title (Miguel Arbel\341ez Vallejo \174 Desarrollador Full Stack \267 Backend)
 /Trapped /False
 >>
 endobj
@@ -1046,5 +1046,5 @@ trailer
 /ID [ <293e336341d826fabe173e5ed2e128a3> <293e336341d826fabe173e5ed2e128a3> ]
 >>
 startxref
-13249
+13313
 %%EOF

@@ -23,13 +23,13 @@ Aplicación académica Full Stack con portales para pacientes, médicos y admini
 **Aporte en el [PR #3](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/pull/3):** ajusté el acceso anticipado a videoconsultas programadas para el paciente titular y el médico asignado. Se conservaron las comprobaciones de permisos y el bloqueo de citas cerradas o vencidas.
 
 **React · TypeScript · FastAPI · PostgreSQL · Docker · LiveKit**  
-[Versión v1.2.0](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/releases/tag/v1.2.0) · [Demo académica en Render](https://vitalsync-demo.onrender.com/login) · [Caso de estudio y demo breve](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK#caso-de-estudio-y-recorrido-de-la-demo)
+[Demo de 72 segundos](https://miguel-arbelaez-portfolio.onrender.com/media/vitalsync-demo.mp4) · [Versión v1.2.0](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/releases/tag/v1.2.0) · [Demo académica en Render](https://vitalsync-demo.onrender.com/login) · [Caso de estudio](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK#caso-de-estudio-y-recorrido-de-la-demo)
 
 ### [API de verificación de correo · .NET](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE)
-API que genera códigos de verificación, guarda hashes en PostgreSQL y aplica expiración y límite de intentos.
+Implementé códigos de un solo uso con hash, vencimiento y límite de intentos. Las pruebas de integración comprueban que un código usado, vencido o bloqueado no permita verificar el correo.
 
 **C# · .NET 10 · ASP.NET Core · Marten · PostgreSQL · MailKit**  
-[Release v1.0.0](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE/releases/tag/v1.0.0) · compilación y análisis de dependencias verificados
+[Release v1.0.0](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE/releases/tag/v1.0.0) · [Pruebas de integración con PostgreSQL](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE/actions/workflows/verification.yml)
 
 ### [Quantum Core · Gestión de transacciones](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK)
 Aplicación académica para registrar créditos, débitos y transferencias y consultar el saldo en pesos colombianos. Docker Compose levanta una base MySQL vacía y aplica la migración. Una prueba en GitHub Actions crea y edita movimientos, reinicia los servicios y comprueba que los datos se conservan.
