@@ -47,6 +47,8 @@ Implementé una búsqueda por significado con embeddings y pgvector. Cinco prueb
 
 ## Otros proyectos
 
+- **SIGMA VIAL** · Proyecto universitario de gestión del tránsito en intersecciones. El proceso de patente está en curso con la universidad. El objetivo es implementar la solución a escala real.
+
 - [JAZA v1.3.0](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/releases/tag/v1.3.0) · Proyecto personal de cotizaciones para restaurantes con Angular, Spring Boot y PostgreSQL. Registra consultas de WhatsApp y permite versionar y aceptar propuestas.
 
 - **Python:** [Mis Proyectos Python](https://github.com/MiguelArbelaez0/MisProyectosPython) — ejercicios organizados por etapas.
