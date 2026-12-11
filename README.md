@@ -3,7 +3,9 @@
 **Desarrollador Full Stack con enfoque en backend**<br>
 Medellín, Colombia · Estudiante de Ingeniería de Sistemas en Fundación Universitaria CEIPA
 
-Desarrollo aplicaciones web y APIs REST como parte de mis proyectos académicos y personales. He trabajado con Java y Spring Boot, Python y FastAPI, y C# y .NET en backend, y con Angular y React en frontend. En mis proyectos aplico control de acceso, persistencia de datos, pruebas y documentación.
+Desarrollo aplicaciones web y APIs REST con Python, C# y Java. En mis proyectos académicos y personales trabajo con React y Angular, diseño reglas de acceso y automatizo pruebas con bases de datos reales.
+
+En VITALSYNC reduje la mediana de arranque de la API de **5,39 s a 2,98 s** en Docker local. [Cómo lo medí en el PR #7](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/pull/7) · [Ver la demo de 72 segundos](https://miguel-arbelaez-portfolio.onrender.com/#vitalsync)
 
 [**Descargar CV (PDF)**](https://github.com/MiguelArbelaez0/MiguelArbelaez0/raw/refs/heads/main/cv-miguel-arbelaez-vallejo.pdf) · [**Portafolio**](https://miguel-arbelaez-portfolio.onrender.com/) · [**LinkedIn**](https://www.linkedin.com/in/miguel-arbel%C3%A1ez-vallejo-57719542b/) · [**Correo**](mailto:arbelaezvallejomiguel@gmail.com) · [**GitHub**](https://github.com/MiguelArbelaez0)
 
@@ -20,13 +22,13 @@ Desarrollo aplicaciones web y APIs REST como parte de mis proyectos académicos 
 ### [VITALSYNC · Plataforma web de salud](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK)
 Aplicación académica Full Stack con portales para pacientes, médicos y administración, reservas, autorización por rol y videoconsultas. Incluye acceso con Google, videollamadas con LiveKit Cloud y pagos simulados.
 
-**Aporte en el [PR #3](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/pull/3):** ajusté el acceso anticipado a videoconsultas programadas para el paciente titular y el médico asignado. Se conservaron las comprobaciones de permisos y el bloqueo de citas cerradas o vencidas.
+En el [PR #3](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/pull/3) habilité el ingreso anticipado solo para el paciente titular y el médico asignado. Las citas cerradas o vencidas siguen bloqueadas. En el [PR #7](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/pull/7) unifiqué las migraciones y el inicio del servidor en un proceso. Comparé cinco arranques por versión sin incluir la reactivación del servicio gratuito de Render.
 
 **React · TypeScript · FastAPI · PostgreSQL · Docker · LiveKit**  
-[Demo de 72 segundos](https://miguel-arbelaez-portfolio.onrender.com/media/vitalsync-demo.mp4) · [Versión v1.2.0](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/releases/tag/v1.2.0) · [Demo académica en Render](https://vitalsync-demo.onrender.com/login) · [Caso de estudio](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK#caso-de-estudio-y-recorrido-de-la-demo)
+[Probar la aplicación](https://vitalsync-demo.onrender.com/) · [Versión v1.2.0](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/releases/tag/v1.2.0) · [Caso de estudio](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK#caso-de-estudio-y-recorrido-de-la-demo)
 
 ### [API de verificación de correo · .NET](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE)
-Implementé códigos de un solo uso con hash, vencimiento y límite de intentos. Las pruebas de integración comprueban que un código usado, vencido o bloqueado no permita verificar el correo.
+Implementé códigos de seis dígitos con vencimiento a los diez minutos. Automaticé cinco comprobaciones con PostgreSQL, incluido el rechazo de un código correcto después de cinco intentos fallidos.
 
 **C# · .NET 10 · ASP.NET Core · Marten · PostgreSQL · MailKit**  
 [Versión v1.0.0](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE/releases/tag/v1.0.0) · [Pruebas de integración con PostgreSQL](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE/actions/workflows/verification.yml)
@@ -34,9 +36,9 @@ Implementé códigos de un solo uso con hash, vencimiento y límite de intentos.
 ### [Quantum Core · Gestión de transacciones](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK)
 Aplicación académica para registrar créditos, débitos y transferencias y consultar el saldo en pesos colombianos. Docker Compose levanta una base MySQL vacía y aplica la migración. Una prueba en GitHub Actions crea y edita movimientos, reinicia los servicios y comprueba que los datos se conservan.
 
-[Versión v1.0.0](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK/releases/tag/v1.0.0) · [Instalación desde cero](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK#instalar-desde-cero) · [Pruebas de integración](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK/actions/workflows/checks.yml)
-
 **React · Vite · Python · Flask · Prisma · MySQL · Docker**
+
+[Versión v1.0.0](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK/releases/tag/v1.0.0) · [Instalación desde cero](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK#instalar-desde-cero) · [Pruebas de integración](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK/actions/workflows/checks.yml)
 
 ### [SoundFlow AI · Búsqueda semántica de música](https://github.com/MiguelArbelaez0/SOUNDFLOW-PRO)
 Implementé una búsqueda por significado con embeddings y pgvector. Cinco pruebas unitarias comprueban cómo el servicio filtra, ordena y limita los resultados.
