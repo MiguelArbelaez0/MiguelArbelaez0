@@ -5,19 +5,38 @@ Medellín, Colombia · Estudiante de Ingeniería de Sistemas en Fundación Unive
 
 Desarrollo aplicaciones web y APIs REST con Python, C# y Java. En mis proyectos académicos y personales trabajo con React y Angular, diseño reglas de acceso y automatizo pruebas con bases de datos reales.
 
+En **[JAZA v1.4.0](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes#recorrido-del-portal-en-im%C3%A1genes)** desarrollé un CRM para consultoría gastronómica con tablero Kanban, indicadores comerciales y propuestas en PDF. [Ver el código](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes)
+
 En VITALSYNC reduje la mediana de arranque de la API de **5,39 s a 2,98 s** en Docker local. [Cómo lo medí en el PR #7](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/pull/7) · [Ver la demo de 72 segundos](https://miguel-arbelaez-portfolio.onrender.com/#vitalsync)
 
 [**Descargar CV (PDF)**](https://github.com/MiguelArbelaez0/MiguelArbelaez0/raw/refs/heads/main/cv-miguel-arbelaez-vallejo.pdf) · [**Portafolio**](https://miguel-arbelaez-portfolio.onrender.com/) · [**LinkedIn**](https://www.linkedin.com/in/miguel-arbel%C3%A1ez-vallejo-57719542b/) · [**Correo**](mailto:arbelaezvallejomiguel@gmail.com) · [**GitHub**](https://github.com/MiguelArbelaez0)
 
 ## Tecnologías y prácticas de desarrollo
 
-- **Backend:** APIs REST con Java y Spring Boot, Python con FastAPI y Flask, y C# con ASP.NET Core.
-- **Frontend:** Angular, React y TypeScript.
-- **Búsqueda semántica:** embeddings con Sentence Transformers y búsqueda vectorial con pgvector.
-- **Datos e infraestructura:** PostgreSQL, MySQL, Supabase, Docker y persistencia relacional/documental.
-- **Prácticas de desarrollo:** control de acceso, validación, pruebas automatizadas, Git y CI.
+- **Backend** con Java y Spring Boot, Python con FastAPI y Flask, y C# con ASP.NET Core. Diseño y documento APIs REST con OpenAPI.
+- **Frontend** con Angular, React y TypeScript.
+- **Búsqueda semántica** con Sentence Transformers y pgvector.
+- **Datos e infraestructura** con PostgreSQL, MySQL, Neon, Supabase, Flyway, Docker, Render y Netlify.
+- **Pruebas e integración continua** con JUnit, Testcontainers, Playwright, Git y GitHub Actions.
 
 ## Proyectos destacados
+
+### [JAZA · CRM para consultoría gastronómica](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes)
+
+El tablero Kanban reúne las solicitudes del formulario web y las consultas de WhatsApp que registra el equipo. Desde cada tarjeta, JAZA puede revisar los datos del restaurante, guardar notas internas y preparar una propuesta.
+
+[![Tablero Kanban de JAZA v1.4.0 con datos ficticios y las cinco etapas de una solicitud](https://raw.githubusercontent.com/MiguelArbelaez0/jaza-gestion-restaurantes/v1.4.0/.github/assets/recorrido-whatsapp-kanban.webp)](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes#recorrido-del-portal-en-im%C3%A1genes)
+
+- Implementé el cambio de etapa por arrastre o selector y la **búsqueda de clientes** por empresa, contacto, teléfono, correo o ciudad.
+- El **panel de indicadores** muestra las solicitudes de los últimos seis meses, su origen y el valor aceptado por moneda. Para calcular la conversión, cada solicitud con una propuesta compartida cuenta una sola vez.
+- Con OpenPDF habilité la **descarga de propuestas por versión**. Solo el equipo puede descargar borradores. El cliente accede por enlace privado y puede aceptar la versión vigente o pedir ajustes.
+- Automaticé **ocho pruebas de integración** con PostgreSQL y Testcontainers. Verifiqué que dos aceptaciones simultáneas generan una sola asesoría. Con Playwright probé el recorrido en escritorio y móvil.
+
+Desplegué la aplicación en Render con PostgreSQL en Neon. La portada estática en Netlify permite contactar a JAZA por WhatsApp incluso cuando la aplicación está suspendida.
+
+**Java 21 · Spring Boot · Angular · TypeScript · PostgreSQL · Flyway · Docker · GitHub Actions**
+
+[Recorrido en imágenes](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes#recorrido-del-portal-en-im%C3%A1genes) · [PDF de ejemplo](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/releases/download/v1.4.0/JAZA-propuesta-de-ejemplo.pdf) · [Versión v1.4.0](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/releases/tag/v1.4.0) · [Pruebas en CI](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/actions/runs/49073229612) · [Sitio público](https://jaza-consultoria-restaurantes.netlify.app/)
 
 ### [VITALSYNC · Plataforma web de salud](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK)
 Aplicación académica Full Stack con portales para pacientes, médicos y administración, reservas, autorización por rol y videoconsultas. Incluye acceso con Google, videollamadas con LiveKit Cloud y pagos simulados.
@@ -50,8 +69,6 @@ Implementé una búsqueda por significado con embeddings y pgvector. Cinco prueb
 ## Otros proyectos
 
 - **SIGMA VIAL** · Proyecto universitario de gestión del tránsito en intersecciones. El proceso de patente está en curso con la universidad. El objetivo es implementar la solución a escala real.
-
-- [JAZA v1.3.0](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/releases/tag/v1.3.0) · Proyecto personal de cotizaciones para restaurantes con Angular, Spring Boot y PostgreSQL. Registra consultas de WhatsApp y permite versionar y aceptar propuestas.
 
 - **Python:** [Mis Proyectos Python](https://github.com/MiguelArbelaez0/MisProyectosPython) — ejercicios organizados por etapas.
 
