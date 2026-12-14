@@ -1,85 +1,47 @@
 # Miguel Arbeláez Vallejo
 
-**Desarrollador Full Stack con enfoque en backend**<br>
-Medellín, Colombia · Estudiante de Ingeniería de Sistemas en Fundación Universitaria CEIPA
+**Desarrollador Full Stack y móvil** · Medellín, Colombia
 
-Desarrollo aplicaciones web y APIs REST con Python, C# y Java. En mis proyectos académicos y personales trabajo con React y Angular, diseño reglas de acceso y automatizo pruebas con bases de datos reales.
+Desarrollo aplicaciones web, APIs REST y aplicaciones móviles con Flutter. Estudio Ingeniería de Sistemas en la Fundación Universitaria CEIPA. Aquí comparto el código, las pruebas y las decisiones técnicas de mis proyectos académicos y personales.
 
-En **[JAZA v1.4.0](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes#recorrido-del-portal-en-im%C3%A1genes)** desarrollé un CRM para consultoría gastronómica con tablero Kanban, indicadores comerciales y propuestas en PDF. [Ver el código](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes)
+| Área | Hoja de vida | Proyectos |
+| --- | --- | --- |
+| Full Stack y Backend | [Descargar CV Full Stack (PDF)](https://github.com/MiguelArbelaez0/MiguelArbelaez0/raw/refs/heads/main/cv-miguel-arbelaez-vallejo.pdf) | [Ver aplicaciones web y APIs](https://miguel-arbelaez-portfolio.onrender.com/#web) |
+| Desarrollo móvil | [Descargar CV Flutter (PDF)](https://github.com/MiguelArbelaez0/MiguelArbelaez0/raw/refs/heads/main/cv-miguel-arbelaez-vallejo-flutter.pdf) | [Ver las cuatro aplicaciones móviles](https://miguel-arbelaez-portfolio.onrender.com/#movil) |
 
-En VITALSYNC reduje la mediana de arranque de la API de **5,39 s a 2,98 s** en Docker local. [Cómo lo medí en el PR #7](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/pull/7) · [Ver la demo de 72 segundos](https://miguel-arbelaez-portfolio.onrender.com/#vitalsync)
+[Portafolio](https://miguel-arbelaez-portfolio.onrender.com/) · [LinkedIn](https://www.linkedin.com/in/miguel-arbel%C3%A1ez-vallejo-57719542b/) · [Correo](mailto:arbelaezvallejomiguel@gmail.com)
 
-[**Descargar CV (PDF)**](https://github.com/MiguelArbelaez0/MiguelArbelaez0/raw/refs/heads/main/cv-miguel-arbelaez-vallejo.pdf) · [**Portafolio**](https://miguel-arbelaez-portfolio.onrender.com/) · [**LinkedIn**](https://www.linkedin.com/in/miguel-arbel%C3%A1ez-vallejo-57719542b/) · [**Correo**](mailto:arbelaezvallejomiguel@gmail.com) · [**GitHub**](https://github.com/MiguelArbelaez0)
+## Full Stack y Backend
 
-## Tecnologías y prácticas de desarrollo
+### [VITALSYNC](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK) · Citas y videoconsultas
 
-- **Backend** con Java y Spring Boot, Python con FastAPI y Flask, y C# con ASP.NET Core. Diseño y documento APIs REST con OpenAPI.
-- **Frontend** con Angular, React y TypeScript.
-- **Búsqueda semántica** con Sentence Transformers y pgvector.
-- **Datos e infraestructura** con PostgreSQL, MySQL, Neon, Supabase, Flyway, Docker, Render y Netlify.
-- **Pruebas e integración continua** con JUnit, Testcontainers, Playwright, Git y GitHub Actions.
+En esta plataforma académica con React, TypeScript, FastAPI y PostgreSQL ajusté el ingreso anticipado a la videoconsulta. Solo el paciente titular y el médico asignado pueden entrar. Las citas cerradas o vencidas siguen bloqueadas.
 
-## Proyectos destacados
+Unifiqué las migraciones y el inicio del servidor. La mediana de arranque de la API en Docker local bajó **de 5,39 a 2,98 segundos** en cinco mediciones por versión. La prueba excluye el tiempo de reactivación de Render.
 
-### [JAZA · CRM para consultoría gastronómica](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes)
+[Demo de 72 segundos](https://miguel-arbelaez-portfolio.onrender.com/#vitalsync) · [Probar la aplicación](https://vitalsync-demo.onrender.com/) · [Permisos en el PR #3](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/pull/3) · [Medición en el PR #7](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/pull/7)
 
-El tablero Kanban reúne las solicitudes del formulario web y las consultas de WhatsApp que registra el equipo. Desde cada tarjeta, JAZA puede revisar los datos del restaurante, guardar notas internas y preparar una propuesta.
+| Proyecto | Qué implementé y cómo lo probé |
+| --- | --- |
+| [API de verificación de correo](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE) | Códigos de un solo uso con C#, ASP.NET Core, Marten y PostgreSQL. [Cinco comprobaciones](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE/blob/main/tests/VerificationFlow/Program.cs) cubren el hash, la caducidad y el límite de intentos. |
+| [Quantum Core](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK) | Registro de movimientos y saldos en pesos colombianos con React, Flask y MySQL. [Automaticé la instalación y las pruebas de persistencia](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK/pull/2) con Docker Compose y GitHub Actions. |
+| [SoundFlow AI](https://github.com/MiguelArbelaez0/SOUNDFLOW-PRO) | Búsqueda de canciones por significado con Python, Sentence Transformers y pgvector. [Cinco pruebas](https://github.com/MiguelArbelaez0/SOUNDFLOW-PRO/blob/main/tests/test_song_service.py) verifican el filtro, el orden y el límite de los resultados. |
+| [JAZA v1.4.0](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes) | CRM para consultoría gastronómica con Spring Boot, Angular y PostgreSQL. Implementé propuestas en PDF y verifiqué que dos aceptaciones simultáneas creen una sola asesoría. [Recorrido del CRM](https://miguel-arbelaez-portfolio.onrender.com/#jaza) · [Versión](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/releases/tag/v1.4.0) |
 
-[![Tablero Kanban de JAZA v1.4.0 con datos ficticios y las cinco etapas de una solicitud](https://raw.githubusercontent.com/MiguelArbelaez0/jaza-gestion-restaurantes/v1.4.0/.github/assets/recorrido-whatsapp-kanban.webp)](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes#recorrido-del-portal-en-im%C3%A1genes)
+## Aplicaciones móviles con Flutter y Dart
 
-- Implementé el cambio de etapa por arrastre o selector y la **búsqueda de clientes** por empresa, contacto, teléfono, correo o ciudad.
-- El **panel de indicadores** muestra las solicitudes de los últimos seis meses, su origen y el valor aceptado por moneda. Para calcular la conversión, cada solicitud con una propuesta compartida cuenta una sola vez.
-- Con OpenPDF habilité la **descarga de propuestas por versión**. Solo el equipo puede descargar borradores. El cliente accede por enlace privado y puede aceptar la versión vigente o pedir ajustes.
-- Automaticé **ocho pruebas de integración** con PostgreSQL y Testcontainers. Verifiqué que dos aceptaciones simultáneas generan una sola asesoría. Con Playwright probé el recorrido en escritorio y móvil.
+Construí cuatro aplicaciones con gestión de estado, integración de APIs y almacenamiento local. Al ejecutar `flutter test` en los cuatro proyectos pasaron **102 pruebas**.
 
-Desplegué la aplicación en Render con PostgreSQL en Neon. La portada estática en Netlify permite contactar a JAZA por WhatsApp incluso cuando la aplicación está suspendida.
+| Aplicación | Decisión técnica | Pruebas |
+| --- | --- | --- |
+| [Libris](https://github.com/MiguelArbelaez0/FLUTTER_BOOKS_CLEAN_BLOC) | Con Cubit mantengo los resultados si falla la paginación de Open Library. Guardo favoritos con SharedPreferences para consultarlos sin conexión. | [23 pruebas](https://github.com/MiguelArbelaez0/FLUTTER_BOOKS_CLEAN_BLOC/tree/main/test) |
+| [E-Commerce](https://github.com/MiguelArbelaez0/ECOMMERCE) | Integré Fake Store API con Dio, guardé el carrito en Hive y calculé los totales en centavos. El proceso de compra es una demostración. | [38 pruebas](https://github.com/MiguelArbelaez0/ECOMMERCE/tree/main/test) |
+| [Sazón](https://github.com/MiguelArbelaez0/FLUTTER_RECIPES_CLEAN_STREAMS) | Con BLoC, Streams y Dio cancelé las consultas de recetas anteriores para evitar que una respuesta tardía reemplace la búsqueda actual. | [31 pruebas](https://github.com/MiguelArbelaez0/FLUTTER_RECIPES_CLEAN_STREAMS/tree/main/flutter_recipes_clean_streams/test) |
+| [Finance](https://github.com/MiguelArbelaez0/FLUTTER_FINANCE_CLEAN_BLOC) | Separé el cálculo del saldo mensual de la interfaz y comprobé que los movimientos se conserven al reabrir Hive. | [10 pruebas](https://github.com/MiguelArbelaez0/FLUTTER_FINANCE_CLEAN_BLOC/blob/main/test/finance_balance_test.dart) |
 
-**Java 21 · Spring Boot · Angular · TypeScript · PostgreSQL · Flyway · Docker · GitHub Actions**
+## Formación y otros proyectos
 
-[Recorrido en imágenes](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes#recorrido-del-portal-en-im%C3%A1genes) · [PDF de ejemplo](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/releases/download/v1.4.0/JAZA-propuesta-de-ejemplo.pdf) · [Versión v1.4.0](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/releases/tag/v1.4.0) · [Pruebas en CI](https://github.com/MiguelArbelaez0/jaza-gestion-restaurantes/actions/runs/49073229612) · [Sitio público](https://jaza-consultoria-restaurantes.netlify.app/)
-
-### [VITALSYNC · Plataforma web de salud](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK)
-Aplicación académica Full Stack con portales para pacientes, médicos y administración, reservas, autorización por rol y videoconsultas. Incluye acceso con Google, videollamadas con LiveKit Cloud y pagos simulados.
-
-En el [PR #3](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/pull/3) habilité el ingreso anticipado solo para el paciente titular y el médico asignado. Las citas cerradas o vencidas siguen bloqueadas. En el [PR #7](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/pull/7) unifiqué las migraciones y el inicio del servidor en un proceso. Comparé cinco arranques por versión sin incluir la reactivación del servicio gratuito de Render.
-
-**React · TypeScript · FastAPI · PostgreSQL · Docker · LiveKit**  
-[Probar la aplicación](https://vitalsync-demo.onrender.com/) · [Versión v1.2.0](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK/releases/tag/v1.2.0) · [Caso de estudio](https://github.com/MiguelArbelaez0/VITALSYNC-FULLSTACK#caso-de-estudio-y-recorrido-de-la-demo)
-
-### [API de verificación de correo · .NET](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE)
-Implementé códigos de seis dígitos con vencimiento a los diez minutos. Automaticé cinco comprobaciones con PostgreSQL, incluido el rechazo de un código correcto después de cinco intentos fallidos.
-
-**C# · .NET 10 · ASP.NET Core · Marten · PostgreSQL · MailKit**  
-[Versión v1.0.0](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE/releases/tag/v1.0.0) · [Pruebas de integración con PostgreSQL](https://github.com/MiguelArbelaez0/MARTEN_SUPABASE/actions/workflows/verification.yml)
-
-### [Quantum Core · Gestión de transacciones](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK)
-Aplicación académica para registrar créditos, débitos y transferencias y consultar el saldo en pesos colombianos. Docker Compose levanta una base MySQL vacía y aplica la migración. Una prueba en GitHub Actions crea y edita movimientos, reinicia los servicios y comprueba que los datos se conservan.
-
-**React · Vite · Python · Flask · Prisma · MySQL · Docker**
-
-[Versión v1.0.0](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK/releases/tag/v1.0.0) · [Instalación desde cero](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK#instalar-desde-cero) · [Pruebas de integración](https://github.com/MiguelArbelaez0/QUANTUM-CORE-FULLSTACK/actions/workflows/checks.yml)
-
-### [SoundFlow AI · Búsqueda semántica de música](https://github.com/MiguelArbelaez0/SOUNDFLOW-PRO)
-Implementé una búsqueda por significado con embeddings y pgvector. Cinco pruebas unitarias comprueban cómo el servicio filtra, ordena y limita los resultados.
-
-**Python · Sentence Transformers · Streamlit · Supabase · pgvector**
-
-[Versión v1.0.0](https://github.com/MiguelArbelaez0/SOUNDFLOW-PRO/releases/tag/v1.0.0) · [Pruebas de búsqueda](https://github.com/MiguelArbelaez0/SOUNDFLOW-PRO/blob/main/tests/test_song_service.py)
-
-## Otros proyectos
-
-- **SIGMA VIAL** · Proyecto universitario de gestión del tránsito en intersecciones. El proceso de patente está en curso con la universidad. El objetivo es implementar la solución a escala real.
-
-- **Python:** [Mis Proyectos Python](https://github.com/MiguelArbelaez0/MisProyectosPython) — ejercicios organizados por etapas.
-
-### Aplicaciones móviles con Flutter y Dart
-
-- [Libris](https://github.com/MiguelArbelaez0/FLUTTER_BOOKS_CLEAN_BLOC) — catálogo de Open Library con Cubit, `package:http` y favoritos locales. [Versión v1.0.0](https://github.com/MiguelArbelaez0/FLUTTER_BOOKS_CLEAN_BLOC/releases/tag/v1.0.0).
-- [E-Commerce](https://github.com/MiguelArbelaez0/ECOMMERCE) — catálogo y carrito de demostración con persistencia local.
-- [Sazón](https://github.com/MiguelArbelaez0/FLUTTER_RECIPES_CLEAN_STREAMS) — catálogo de recetas con BLoC y Streams.
-- [Finance](https://github.com/MiguelArbelaez0/FLUTTER_FINANCE_CLEAN_BLOC) — finanzas personales con almacenamiento local en Hive.
-
-## Formación
-
-- **Ingeniería de Sistemas** — Fundación Universitaria CEIPA (en curso).
-- **Misión TIC 2022** — Universidad de Caldas. Diplomado en Habilidades en Programación con énfasis en aplicaciones móviles (800 horas).
+- **Ingeniería de Sistemas** · Fundación Universitaria CEIPA, en curso desde enero de 2025.
+- **Misión TIC 2022** · Diplomado en Habilidades en Programación con énfasis en aplicaciones móviles, Universidad de Caldas, 800 horas.
+- **SIGMA VIAL** · Proyecto universitario de gestión del tránsito en intersecciones. El proceso de patente está en curso con la universidad.
+- [Mis proyectos de Python](https://github.com/MiguelArbelaez0/MisProyectosPython) · Ejercicios de programación organizados por etapas.
